@@ -201,66 +201,14 @@ nav ul li a:hover{
 
 
 
-.card::before{
 
-    content:"";
-
-    position:absolute;
-
-    top:0;
-
-    left:-100%;
-
-    width:100%;
-
-    height:100%;
-
-    background:rgba(255,255,255,.35);
-
-    transform:skewX(-25deg);
-
-    transition:.8s;
-
-}
-
-.card:hover::before{
-
-    left:120%;
-
-}
 
 .card{
 
     font-size:36px;
 
 }
-.card{
 
-    animation:floatCard 3s ease-in-out infinite;
-
-}
-
-@keyframes floatCard{
-
-0%{
-
-transform:translateY(0);
-
-}
-
-50%{
-
-transform:translateY(-8px);
-
-}
-
-100%{
-
-transform:translateY(0);
-
-}
-
-}
 
 .card h2{
 
@@ -1031,4 +979,64 @@ font-size:18px;
 
 background:#e68900;
 
+}
+
+
+
+
+.learning-section{
+    width:90%;
+    margin:60px auto;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:220px;
+    height:320px;
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items:center;
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.icon{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.card h3{
+    font-size:28px;
+    color:#333;
+    margin-bottom:35px;
+}
+
+.card button{
+    width:140px;
+    height:48px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(45deg,#ff6b6b,#ffb347);
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.card button:hover{
+    transform:scale(1.08);
 }
